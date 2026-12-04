@@ -396,7 +396,7 @@
     },
     {
       "name": "vault-view",
-      "description": "Local Markdown vault workspace for Hermes Desktop with visual editing, progressive reading, cached image previews, shared tabs, tag search, links, backlinks, a note graph and Canvas mind map creation. Compatible with Obsidian vaults. Includes explicitly requested portable Markdown attachments with native file cards and enhanced Vault View actions on Desktop.",
+      "description": "Local Markdown vault workspace for Hermes Desktop with visual editing, progressive reading, cached image previews, shared tabs, tag search, internal and external links, isolated local HTML previews, backlinks, a note graph and Canvas mind map creation. Compatible with Obsidian vaults. Includes explicitly requested portable Markdown attachments with native file cards and enhanced Vault View actions on Desktop.",
       "author": "ergoCogn sàrl",
       "tags": [
         "desktop",
@@ -406,7 +406,7 @@
         "obsidian"
       ],
       "repo": "ergocogn/hermes-desktop-plugin-vault-view",
-      "ref": "9d94d6abf5609e0a895eda1c91f1a4c2c981c91c",
+      "ref": "eb701c29682dd1e817e785a7c336c0af820b6262",
       "homepage": "https://github.com/ergocogn/hermes-desktop-plugin-vault-view",
       "capabilities": [
         "desktop-ui",
