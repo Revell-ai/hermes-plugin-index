@@ -357,7 +357,7 @@
     },
     {
       "name": "rss-reader",
-      "description": "Three-column RSS reader with folders, reader-mode capture, feed-wide mute rules, keyboard navigation, and `/rss` commands for refresh, grading refinement, and subscription discovery.",
+      "description": "Three-column RSS reader with folders, reader-mode capture, feed-wide mute rules, keyboard navigation, Reddit account feeds through the Reddit plugin, a Services tab for Reddit connection status, and `/rss` commands for refresh, grading refinement, and subscription discovery.",
       "author": "Apostol Apostolov",
       "tags": [
         "desktop",
@@ -367,7 +367,7 @@
       ],
       "repo": "apoapostolov/hermes-agent-awesome-plugins",
       "subdir": "public/rss-reader",
-      "ref": "246b89cb955db1302f8156df4c4a09b0b6c013df",
+      "ref": "0cbe29d5b1dc0bc1cc3c51e0630e3b040aa669c8",
       "homepage": "https://github.com/apoapostolov/hermes-agent-awesome-plugins/tree/main/public/rss-reader",
       "api_version": 1,
       "added_at": "2026-09-16",
