@@ -25,7 +25,7 @@
       "description": "Revell memory provider for Hermes — verbatim boot payload delivery at session start and on compaction, cross-session identity continuity, agent-first memory framing.",
       "author": "Revell, Inc.",
       "repo": "Revell-ai/revell-onyx",
-      "ref": "10d584e06316ced2cc68dc9a7f042474d4248ddd",
+      "ref": "2d8988976748adea8e27198307c3a3ad43587424",
       "subdir": "lark",
       "homepage": "https://revell.ai",
       "tags": [
